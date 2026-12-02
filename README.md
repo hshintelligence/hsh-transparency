@@ -97,7 +97,7 @@ join(a, b)    = sha256(b'\x01' + bytes.fromhex(a) + bytes.fromhex(b))
 | algorithm | days |
 |---|---|
 | `sha256-carry-v1` | 2026-08-13, 2026-08-14, 2026-08-15, 2026-08-16, 2026-08-20, 2026-08-21 |
-| `sha256-rfc6962-v2` | 2026-08-22, 2026-08-25, 2026-08-27, 2026-08-28, 2026-08-29, 2026-09-01, 2026-09-02, 2026-09-03, 2026-09-04, 2026-09-05, 2026-09-06, 2026-09-07, 2026-09-09, 2026-09-10, 2026-09-11, 2026-09-13, 2026-09-14, 2026-09-15, 2026-09-16, 2026-09-17, 2026-09-18, 2026-09-19, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-25, 2026-09-26, 2026-09-29, 2026-09-30, 2026-10-01, 2026-10-02, 2026-10-03, 2026-10-06, 2026-10-07, 2026-10-08, 2026-10-09, 2026-10-10, 2026-10-14, 2026-10-15, 2026-10-16, 2026-10-17, 2026-10-20, 2026-10-21, 2026-10-22, 2026-10-23, 2026-10-24, 2026-10-27, 2026-10-28, 2026-10-29, 2026-10-30, 2026-10-31, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-10, 2026-11-11, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-28 |
+| `sha256-rfc6962-v2` | 2026-08-22, 2026-08-25, 2026-08-27, 2026-08-28, 2026-08-29, 2026-09-01, 2026-09-02, 2026-09-03, 2026-09-04, 2026-09-05, 2026-09-06, 2026-09-07, 2026-09-09, 2026-09-10, 2026-09-11, 2026-09-13, 2026-09-14, 2026-09-15, 2026-09-16, 2026-09-17, 2026-09-18, 2026-09-19, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-25, 2026-09-26, 2026-09-29, 2026-09-30, 2026-10-01, 2026-10-02, 2026-10-03, 2026-10-06, 2026-10-07, 2026-10-08, 2026-10-09, 2026-10-10, 2026-10-14, 2026-10-15, 2026-10-16, 2026-10-17, 2026-10-20, 2026-10-21, 2026-10-22, 2026-10-23, 2026-10-24, 2026-10-27, 2026-10-28, 2026-10-29, 2026-10-30, 2026-10-31, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-10, 2026-11-11, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-28, 2026-12-01 |
 
 `tree_depth` in the table below counts levels **including the leaves**: 23 leaves is depth 6, 5,329 is depth 14. It is informational — the proof path length is what a verifier uses — and it is stated here so it is not one more thing to guess. For `sha256-rfc6962-v2` the tree is not built level by level and the figure is recorded as the recursion depth.
 
@@ -179,6 +179,7 @@ The change was made on 2026-08-23. Roots published before it are `sha256-carry-v
 | 2026-11-25 | 1,997 | 12 | `sha256-rfc6962-v2` | `c404f2eb59ced2da16dcd7336be02ad70853d43154b6c544f782802fb562db04` |
 | 2026-11-26 | 1,644 | 12 | `sha256-rfc6962-v2` | `761b597a9a56e6c68aa113ddd85027553b94b5e47956c75ac4e74d1b1765fcae` |
 | 2026-11-28 | 845 | 11 | `sha256-rfc6962-v2` | `e90536a510b1a786844713f97dba39c21c32c6667b0c616c0243571ab0b2a266` |
+| 2026-12-01 | 1,678 | 12 | `sha256-rfc6962-v2` | `786a4dacd5ff00c300a609a5c36903fe089fba4ff3710db5392266ab65563758` |
 
 ## Days with no root
 
@@ -222,6 +223,8 @@ Listed explicitly rather than omitted. A log with unexplained gaps reads as conc
 | 2026-11-22 | 0 | no records were ingested on this day |
 | 2026-11-23 | 0 | no records were ingested on this day |
 | 2026-11-27 | 0 | no records were ingested on this day |
+| 2026-11-29 | 0 | no records were ingested on this day |
+| 2026-11-30 | 0 | no records were ingested on this day |
 
 A day is only eligible for a root once it has closed. The current day will appear here after it does; a root published over a batch that can still grow would be wrong by the next record admitted.
 
@@ -231,4 +234,4 @@ A day is only eligible for a root once it has closed. The current day will appea
 * **It does not cover records we never ingested.** A day with no root above is a day nothing was admitted, not a day something was hidden.
 * **The commits here are not cryptographically signed.** The timestamp is GitHub's, which is a third party, and that is the property this log needs. Signing would upgrade "GitHub says this date" to "HSH attested this date"; it is not in place yet and this sentence will be removed when it is.
 
-_Generated 2026-12-01T20:37:55.046019+00:00_
+_Generated 2026-12-02T02:37:14.043036+00:00_
