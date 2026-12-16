@@ -97,7 +97,7 @@ join(a, b)    = sha256(b'\x01' + bytes.fromhex(a) + bytes.fromhex(b))
 | algorithm | days |
 |---|---|
 | `sha256-carry-v1` | 2026-08-13, 2026-08-14, 2026-08-15, 2026-08-16, 2026-08-20, 2026-08-21 |
-| `sha256-rfc6962-v2` | 2026-08-22, 2026-08-25, 2026-08-27, 2026-08-28, 2026-08-29, 2026-09-01, 2026-09-02, 2026-09-03, 2026-09-04, 2026-09-05, 2026-09-06, 2026-09-07, 2026-09-09, 2026-09-10, 2026-09-11, 2026-09-13, 2026-09-14, 2026-09-15, 2026-09-16, 2026-09-17, 2026-09-18, 2026-09-19, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-25, 2026-09-26, 2026-09-29, 2026-09-30, 2026-10-01, 2026-10-02, 2026-10-03, 2026-10-06, 2026-10-07, 2026-10-08, 2026-10-09, 2026-10-10, 2026-10-14, 2026-10-15, 2026-10-16, 2026-10-17, 2026-10-20, 2026-10-21, 2026-10-22, 2026-10-23, 2026-10-24, 2026-10-27, 2026-10-28, 2026-10-29, 2026-10-30, 2026-10-31, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-10, 2026-11-11, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05 |
+| `sha256-rfc6962-v2` | 2026-08-22, 2026-08-25, 2026-08-27, 2026-08-28, 2026-08-29, 2026-09-01, 2026-09-02, 2026-09-03, 2026-09-04, 2026-09-05, 2026-09-06, 2026-09-07, 2026-09-09, 2026-09-10, 2026-09-11, 2026-09-13, 2026-09-14, 2026-09-15, 2026-09-16, 2026-09-17, 2026-09-18, 2026-09-19, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-25, 2026-09-26, 2026-09-29, 2026-09-30, 2026-10-01, 2026-10-02, 2026-10-03, 2026-10-06, 2026-10-07, 2026-10-08, 2026-10-09, 2026-10-10, 2026-10-14, 2026-10-15, 2026-10-16, 2026-10-17, 2026-10-20, 2026-10-21, 2026-10-22, 2026-10-23, 2026-10-24, 2026-10-27, 2026-10-28, 2026-10-29, 2026-10-30, 2026-10-31, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-10, 2026-11-11, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05, 2026-12-15 |
 
 `tree_depth` in the table below counts levels **including the leaves**: 23 leaves is depth 6, 5,329 is depth 14. It is informational — the proof path length is what a verifier uses — and it is stated here so it is not one more thing to guess. For `sha256-rfc6962-v2` the tree is not built level by level and the figure is recorded as the recursion depth.
 
@@ -184,6 +184,7 @@ The change was made on 2026-08-23. Roots published before it are `sha256-carry-v
 | 2026-12-03 | 2,381 | 13 | `sha256-rfc6962-v2` | `9784c5044fe1e629a631d1fe4cf535546428afd9704aecf0f40e5b45fd3167ab` |
 | 2026-12-04 | 3,083 | 13 | `sha256-rfc6962-v2` | `f2add10b4af4571916a5933b1f22d6ad1b1e8e8ede1c694dc72f367123ec7a9f` |
 | 2026-12-05 | 4 | 3 | `sha256-rfc6962-v2` | `ad1cc14e497815ef1b19290856f7cc4eb91b49e8cd0291a035026da34f2b1ee9` |
+| 2026-12-15 | 2,034 | 12 | `sha256-rfc6962-v2` | `c094999eaf6900faf304f46a14622ec4da07b0e64594bf11992abca562d95aba` |
 
 ## Days with no root
 
@@ -229,6 +230,15 @@ Listed explicitly rather than omitted. A log with unexplained gaps reads as conc
 | 2026-11-27 | 0 | no records were ingested on this day |
 | 2026-11-29 | 0 | no records were ingested on this day |
 | 2026-11-30 | 0 | no records were ingested on this day |
+| 2026-12-06 | 0 | no records were ingested on this day |
+| 2026-12-07 | 0 | no records were ingested on this day |
+| 2026-12-08 | 0 | no records were ingested on this day |
+| 2026-12-09 | 0 | no records were ingested on this day |
+| 2026-12-10 | 0 | no records were ingested on this day |
+| 2026-12-11 | 0 | no records were ingested on this day |
+| 2026-12-12 | 0 | no records were ingested on this day |
+| 2026-12-13 | 0 | no records were ingested on this day |
+| 2026-12-14 | 0 | no records were ingested on this day |
 
 A day is only eligible for a root once it has closed. The current day will appear here after it does; a root published over a batch that can still grow would be wrong by the next record admitted.
 
@@ -238,4 +248,4 @@ A day is only eligible for a root once it has closed. The current day will appea
 * **It does not cover records we never ingested.** A day with no root above is a day nothing was admitted, not a day something was hidden.
 * **The commits here are not cryptographically signed.** The timestamp is GitHub's, which is a third party, and that is the property this log needs. Signing would upgrade "GitHub says this date" to "HSH attested this date"; it is not in place yet and this sentence will be removed when it is.
 
-_Generated 2026-12-15T21:08:17.508433+00:00_
+_Generated 2026-12-16T03:07:24.888839+00:00_
