@@ -97,7 +97,7 @@ join(a, b)    = sha256(b'\x01' + bytes.fromhex(a) + bytes.fromhex(b))
 | algorithm | days |
 |---|---|
 | `sha256-carry-v1` | 2026-08-13, 2026-08-14, 2026-08-15, 2026-08-16, 2026-08-20, 2026-08-21 |
-| `sha256-rfc6962-v2` | 2026-08-22, 2026-08-25, 2026-08-27, 2026-08-28, 2026-08-29, 2026-09-01, 2026-09-02, 2026-09-03, 2026-09-04, 2026-09-05, 2026-09-06, 2026-09-07, 2026-09-09, 2026-09-10, 2026-09-11, 2026-09-13, 2026-09-14, 2026-09-15, 2026-09-16, 2026-09-17, 2026-09-18, 2026-09-19, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-25, 2026-09-26, 2026-09-29, 2026-09-30, 2026-10-01, 2026-10-02, 2026-10-03, 2026-10-06, 2026-10-07, 2026-10-08, 2026-10-09, 2026-10-10, 2026-10-14, 2026-10-15, 2026-10-16, 2026-10-17, 2026-10-20, 2026-10-21, 2026-10-22, 2026-10-23, 2026-10-24, 2026-10-27, 2026-10-28, 2026-10-29, 2026-10-30, 2026-10-31, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-10, 2026-11-11, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-19 |
+| `sha256-rfc6962-v2` | 2026-08-22, 2026-08-25, 2026-08-27, 2026-08-28, 2026-08-29, 2026-09-01, 2026-09-02, 2026-09-03, 2026-09-04, 2026-09-05, 2026-09-06, 2026-09-07, 2026-09-09, 2026-09-10, 2026-09-11, 2026-09-13, 2026-09-14, 2026-09-15, 2026-09-16, 2026-09-17, 2026-09-18, 2026-09-19, 2026-09-22, 2026-09-23, 2026-09-24, 2026-09-25, 2026-09-26, 2026-09-29, 2026-09-30, 2026-10-01, 2026-10-02, 2026-10-03, 2026-10-06, 2026-10-07, 2026-10-08, 2026-10-09, 2026-10-10, 2026-10-14, 2026-10-15, 2026-10-16, 2026-10-17, 2026-10-20, 2026-10-21, 2026-10-22, 2026-10-23, 2026-10-24, 2026-10-27, 2026-10-28, 2026-10-29, 2026-10-30, 2026-10-31, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-06, 2026-11-07, 2026-11-10, 2026-11-11, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-28, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04, 2026-12-05, 2026-12-15, 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-19, 2026-12-22 |
 
 `tree_depth` in the table below counts levels **including the leaves**: 23 leaves is depth 6, 5,329 is depth 14. It is informational — the proof path length is what a verifier uses — and it is stated here so it is not one more thing to guess. For `sha256-rfc6962-v2` the tree is not built level by level and the figure is recorded as the recursion depth.
 
@@ -189,6 +189,7 @@ The change was made on 2026-08-23. Roots published before it are `sha256-carry-v
 | 2026-12-17 | 2,205 | 13 | `sha256-rfc6962-v2` | `0e5d95481a73f0b6000ffe2e686e5d669d4d1e6db7d45c685c021d63f8e51e90` |
 | 2026-12-18 | 2,922 | 13 | `sha256-rfc6962-v2` | `f4eba0896059926b6c2969a0725b04c9c68e31e04f0080a0f79908f7847a53e2` |
 | 2026-12-19 | 2,083 | 13 | `sha256-rfc6962-v2` | `db8c7e89fa45b002f36fdee9f66226eb6211cca34fc46e23b2747cb07b31b8f0` |
+| 2026-12-22 | 2,021 | 12 | `sha256-rfc6962-v2` | `e5b87be6c46d8af1f0a0ef5b2745d20b4bea4651e11febc8cbf8dfebd68b3950` |
 
 ## Days with no root
 
@@ -243,6 +244,8 @@ Listed explicitly rather than omitted. A log with unexplained gaps reads as conc
 | 2026-12-12 | 0 | no records were ingested on this day |
 | 2026-12-13 | 0 | no records were ingested on this day |
 | 2026-12-14 | 0 | no records were ingested on this day |
+| 2026-12-20 | 0 | no records were ingested on this day |
+| 2026-12-21 | 0 | no records were ingested on this day |
 
 A day is only eligible for a root once it has closed. The current day will appear here after it does; a root published over a batch that can still grow would be wrong by the next record admitted.
 
@@ -252,4 +255,4 @@ A day is only eligible for a root once it has closed. The current day will appea
 * **It does not cover records we never ingested.** A day with no root above is a day nothing was admitted, not a day something was hidden.
 * **The commits here are not cryptographically signed.** The timestamp is GitHub's, which is a third party, and that is the property this log needs. Signing would upgrade "GitHub says this date" to "HSH attested this date"; it is not in place yet and this sentence will be removed when it is.
 
-_Generated 2026-12-22T21:10:59.204049+00:00_
+_Generated 2026-12-23T03:10:05.963808+00:00_
